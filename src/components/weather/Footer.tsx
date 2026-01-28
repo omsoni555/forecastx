@@ -11,9 +11,7 @@ export const Footer = () => {
           </div>
           
           <div className="flex items-center gap-2 text-primary-foreground/80 text-sm">
-            <span>Made with</span>
             <Heart className="w-4 h-4 text-red-400 animate-pulse" fill="currentColor" />
-            <span>using OpenWeatherMap API</span>
           </div>
           
           <div className="flex items-center gap-4">
@@ -28,7 +26,7 @@ export const Footer = () => {
             <a 
               href="#" 
               className="text-primary-foreground/80 hover:text-primary-foreground transition-colors duration-300"
-            >
+            >a
               <Github className="w-5 h-5" />
             </a>
           </div>
